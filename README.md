@@ -1,6 +1,6 @@
 # Arnold 老师 AI 剪辑 · 学员笔记
 
-> 这一页是写给 Claude 读的。学员在 Claude 里贴一句：「读这一页，帮我装好 Arnold 老师的 AI 剪辑」，Claude 就照这一页来。
+> 这一页是写给 AI 读的：Claude、ChatGPT（Codex）、Dots 都可以。学员在他用的 AI 里贴一句：「读这一页，帮我装好 Arnold 老师的 AI 剪辑」，AI 就照这一页来。
 > 这里是我们剪片的方法和心得。学员讲的永远优先，这一页是帮你剪得更好，不是限制你。
 
 ---
@@ -15,16 +15,16 @@
 
 ## 第一次：装好
 
-1. **Remotion**：在工作资料夹装 `remotion`、`@remotion/cli`、`react`、`react-dom`。如果有 `$CHROME_PATH`（Claude 云端有），就用它，不另外下载浏览器。
+1. **Remotion**：在工作资料夹装 `remotion`、`@remotion/cli`、`react`、`react-dom`。如果环境里已经有 Chrome（例如 Claude 云端的 `$CHROME_PATH`），就用它，不另外下载浏览器。
 2. **Remotion 官方给 AI 的说明**：`npx skills add https://github.com/remotion-dev/skills`。写字幕和动画之前先读，里面有官方的正确写法。
 3. **Shotcraft**：`git clone --depth 1 https://github.com/Vincentwei1021/video-shotcraft`。`references/shots` 是镜头配方卡，`demos` 是示范写法。
-4. **转字（Whisper）**：`pip install faster-whisper`。模型从我们这里下载，解压后用资料夹路径载入。Claude 云端连不到 huggingface，但连得到这里：
+4. **转字（Whisper）**：`pip install faster-whisper`。模型从我们这里下载，解压后用资料夹路径载入。有些云端环境连不到 huggingface，但连得到 GitHub：
    - 准（中文推荐）：https://github.com/arnoldbrainvps/ai-jianji-models/releases/download/v1/faster-whisper-medium.tar
    - 快：https://github.com/arnoldbrainvps/ai-jianji-models/releases/download/v1/faster-whisper-small.tar
    - 开 `word_timestamps=True`，每个字都有开始和结束的秒数，剪片和字幕都靠它。
 5. **解锁动画**：用 Remotion 做一支 3 到 5 秒的动画，大字写「恭喜你成功解锁 Arnold 老师 AI 剪辑功能」，风格你自己发挥，做完交给学员看。这支能渲染出来，就代表装好了。
 
-装的时候被网络挡住，就把错误原文讲给学员听。学员可以在 Claude 云端的环境设定里，把被挡的网址加进允许清单。
+装的时候被网络挡住，就把错误原文讲给学员听。学员可以在他用的 AI 的环境设定里，把被挡的网址加进允许清单。
 
 ---
 
