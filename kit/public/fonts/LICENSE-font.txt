@@ -1,0 +1,1 @@
+SHSerif-Heavy.ttf = Source Han Serif (思源宋体) Heavy, © Adobe, SIL Open Font License 1.1: https://openfontlicense.org
